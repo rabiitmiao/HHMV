@@ -3,19 +3,19 @@ We propose HHMV, a hierarchical hyperbolic enhanced multi-view learning framewor
 
 <img width="837" height="322" alt="image" src="https://github.com/user-attachments/assets/02bdbecb-f15f-4301-a790-0b8ef3a4b1a5" />
 
-## 💌Environment
+## Environment
 ```bash
 pip install -r requirements.txt
 pip install git+https://github.com/openai/CLIP.git
 ```
-## 💌Expected data files
+## Expected data files
 ```text
 <data-dir>/voc/voc_labels.txt
 <data-dir>/voc/voc_lt_test.txt
 <data-dir>/voc/class_freq.pkl
 ```
 Image paths in `voc_lt_test.txt` are resolved relative to `<data-dir>/voc/`.
-## 💌Evaluation
+## Evaluation
 ```bash
 cd /root/autodl-tmp/HHMV_Submission
 python eval_voc.py \
