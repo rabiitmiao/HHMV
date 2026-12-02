@@ -1,6 +1,9 @@
 # HHMV
 We propose HHMV, a hierarchical hyperbolic enhanced multi-view learning framework. Built upon a frozen vision-language pre-trained model, HHMV enhances image-text matching from global--local and Euclidean--hyperbolic perspectives with only a few additional parameters.
 
+<img width="837" height="322" alt="image" src="https://github.com/user-attachments/assets/02bdbecb-f15f-4301-a790-0b8ef3a4b1a5" />
+
+
 This package contains the inference code and model state required to reproduce the reported HHMV result on the VOC-LT test split.
 Package contents
 ```text
